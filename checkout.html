@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | GLOW DROP</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header id="nav"></header>
+<main>
+<section id="checkout" class="checkout">
+  <form id="form" novalidate>
+    <h2>Checkout</h2>
+    <label>First Name<input name="first" autocomplete="given-name"><small></small></label>
+    <label>Last Name<input name="last" autocomplete="family-name"><small></small></label>
+    <label>Phone Number<input name="phone" type="tel" placeholder="01012345678" autocomplete="tel"><small></small></label>
+    <label>Governorate<select name="governorate"><option value="">Choose your governorate</option></select><small></small></label>
+    <label>Full Address<textarea name="address" rows="3" autocomplete="street-address"></textarea><small></small></label>
+    <label class="cod"><input type="radio" checked> Cash on Delivery (COD)</label>
+    <p id="formError" class="error" role="alert"></p>
+    <button class="btn">Place My Order</button>
+    <p><small>Demo checkout: no order is sent and no data is stored.</small></p>
+  </form>
+  <aside><h3>Order Summary</h3><div id="summary"></div></aside>
+</section>
+<section id="success" class="success center" hidden>
+  <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg>
+  <h1>Your Glow Is On Its Way!</h1>
+  <p>Thank you for choosing Glow Drop.<br>Your order has been placed successfully.<br>Get ready to glow!</p>
+  <a href="about.html#shop" class="btn">Continue Shopping</a>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/checkout.js"></script>
+</body></html>

@@ -1,0 +1,15 @@
+@media (max-width:850px) {
+  #burger { display:block; }
+  .bar { gap:14px; }
+  #menu a { display:block; }
+  #menu { position:absolute; top:100%; left:0; right:0; flex-direction:column; padding:20px; background:#fff7fa; opacity:0; visibility:hidden; transform:translateY(-12px); transition:.3s; }
+  #nav.open #menu { opacity:1; visibility:visible; transform:none; }
+  .split,.checkout { grid-template-columns:minmax(0,1fr); }
+  .grid { grid-template-columns:minmax(0,1fr); max-width:520px; }
+  #products { max-width:520px; }
+  section { padding-block:60px; }
+}
+@media (max-aspect-ratio:1/1) {   /* portrait screens: show both people in full */
+  .hero-back { display:block; filter:blur(18px); scale:1.1; }
+  .hero-photo { object-fit:contain; object-position:center; -webkit-mask-image:none; }
+}

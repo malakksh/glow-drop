@@ -1,0 +1,19 @@
+.hero-photo { animation:reveal 1.8s ease both, zoom 12s ease-out both; }
+.hero-copy>* { animation:rise .9s ease both; }
+.hero-copy h1 { animation-delay:.3s; } .hero-copy p { animation-delay:.55s; } .hero-copy .btn { animation-delay:.8s; }
+.reveal { opacity:0; translate:0 28px; transition:opacity .8s, translate .8s, box-shadow .3s, transform .3s; }
+.reveal.visible { opacity:1; translate:0 0; }
+.card:hover { transform:translateY(-8px); box-shadow:0 20px 40px #b8326828; }
+@keyframes reveal { from { opacity:.12; } }
+@keyframes zoom { to { scale:1.05; } }
+@keyframes rise { from { opacity:0; transform:translateY(24px); } }
+.success { min-height:90vh; padding-top:130px; background:radial-gradient(var(--pink) 3px,transparent 4px) 0 0/70px 90px,var(--soft); animation:rise .8s both; }
+.success svg { width:120px; margin:0 auto 20px; fill:#fff; stroke:var(--rose); stroke-width:3; }
+.success circle,.success path { stroke-dasharray:160; animation:draw 1.2s ease both; }
+.success path { animation-delay:.6s; }
+@keyframes draw { from { stroke-dashoffset:160; } }
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+@keyframes pop { from { opacity:.4; scale:.92; } }
